@@ -1,0 +1,516 @@
+
+*
+{
+    box-sizing: border-box;
+}
+body
+{
+    margin: 0;
+}
+ul
+{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.left
+{
+    background-color:white;
+    width: 45px;
+    height: 90px;
+    position: fixed;
+    top: 230px;
+    right: 0px;
+    z-index: 999;
+    border-radius: 4px;
+    flex-direction: column;
+    display: flex;
+}
+.left i
+{
+    color:#686868;
+    padding: 12px;
+    font-size: 20px;
+}
+.left i:nth-child(1) , .left i:nth-child(2)
+{
+    transition: color 0.5s;
+}
+.left i:nth-child(1):hover
+{
+    color: #218FE6;
+}
+.left i:nth-child(2):hover
+{
+    color: #218FE6;
+}
+/* Start Header */
+.container
+{
+    width: 80%;
+    margin: auto;
+}
+.navbar
+{
+    background-color: rgba(0,0,0,0.3);
+}
+.navbar .container2
+{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.nav-links li
+{
+    display: inline-block;
+    padding: 30px 10px 0 25px;
+}
+.nav-links a
+{
+    color: white;
+    text-decoration: none;
+}
+.navlogo 
+{
+    padding: 10px 10px 0;
+    
+}
+.navlogo a
+{
+    color: white;
+}
+.navlogo img
+{
+    width: 190px;
+}
+
+.header
+{
+  background-image: url(../images/ima2.jpg);
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+.header-content
+{
+    text-align: center;
+}
+.content
+{
+    margin-block: 65px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+}
+.content h1
+{
+    font-family: Alegreya ;
+    font-size: 76px;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0;
+    color: white;
+}
+.content p
+{
+    font-family: Alegreya Sans;
+     font-size: 20px;
+    font-weight: 400;
+    font-style: normal;
+   padding: 10px 0 0 0 0;
+   color: white;
+   
+}
+.content span
+{
+    font-family: Alegreya Sans;
+     font-size: 22px;
+    font-weight: 400;
+    font-style: normal;
+   color: white;
+}
+.button1
+{
+    color: white;
+    padding: 15px;
+    text-align: center;
+    background-color: #8E7754;
+    transition: color 0.5s, background-color 0.5s;
+    border: 1px solid #8E7754 ;
+    border-radius: 3px;
+    margin: 5px;
+}
+.button2
+{
+    color: white;
+    padding: 15px;
+    text-align: center;
+    background-color: transparent;
+    transition: color 0.5s, background-color 0.5s;
+    border: 1px solid white ;
+    border-radius: 3px;
+    margin: 5px;
+}
+.button1:hover
+{
+    color: black;
+    background-color: white;
+}
+.button2:hover
+{
+    color: black;
+    background-color: white;
+}
+
+/* End Of Header */
+
+/* Start Of Who We Are */
+.who .container2
+{
+    display: flex;
+}
+.who-img
+{
+    width: 50%;
+    margin: 80px 60px 80px 0px;
+}
+.who-img p
+{
+    color: #686868;
+    font-family: Alegreya Sans;
+     font-size: 17px;
+    font-weight: 400;
+    padding-left: 20px;
+    line-height: 30px;
+  
+}
+.who-img img
+{
+    width: 100%;
+    margin: 20px 0;
+}
+.who-img li
+{
+    padding: 1px;
+    color: #686868;
+    font-family: Alegreya Sans;
+     font-size: 17px;
+    font-weight: 400;
+}
+.who-img li i
+{
+    padding: 9px ;
+    height: 36px;
+    width: 36px;
+    border-radius: 50%;
+    border: 1px lightgray solid;
+    margin: 5px 10px 5px 10px;
+    color: #8E7754;
+    background-color: white;
+   
+}
+
+.container2
+{
+    margin: auto;
+    width: 90%;
+}
+.who-img h2
+{
+      font-family: Alegreya ;
+    font-size: 32px;
+    font-weight: 400;
+    padding-top: 40px;
+    padding-left: 20px;
+}
+/* End of Who We Are */
+
+/* Start Of Location */
+
+.location
+{
+     background-color: #F8F8F8;
+}
+.location .container2
+{
+    display: flex;
+}
+.location-content
+{
+    width: 50%;
+    margin: 150px 60px 150px 0;
+}
+.location-img
+{
+    width: 50%;
+}
+.location-img img
+{
+    width: 100%;
+     margin: 90px 60px 90px 0px;
+}
+.location-content p
+{
+    margin-top: 25px;
+    line-height: 30px;
+     font-family: Alegreya Sans;
+     font-size: 17px;
+    font-weight: 400;
+    color: rgb(104, 104, 104);
+     line-height: 36px;
+}
+.location-content h2
+{
+    font-family: Alegreya ;
+    font-size: 32px;
+    font-weight: 400;
+    color: rgb(48, 48, 48);
+    
+}
+/* End Of Location */
+
+/* Start Of Backing */
+
+.baking
+{
+    margin:70px;
+    text-align: center;
+}
+.baking h2
+{
+    font-family: Alegreya ;
+    font-size: 30px;
+    font-weight: 400;
+    color: rgb(48, 48, 48);
+}
+.baking h3
+{
+       font-family: Alegreya Sans;
+     font-size: 17px;
+    font-weight: 400;
+    color: rgb(104, 104, 104);  
+
+}
+.baking2 
+{
+    display: flex;
+}
+.baking-item
+{
+    width: 33.33%;
+    text-align: center;
+}
+.item1
+{
+    padding-right: 35px;
+}
+.item2
+{
+    padding-inline: 20px;
+}
+.item3
+{
+    padding-left: 35px;
+}
+.baking-item img
+{
+width: 100%;
+}
+.baking-item h2
+{
+    font-family: Alegreya ;
+    font-size: 22px;
+    font-weight: 400;
+    color: rgb(48, 48, 48);
+}
+.baking-item h3
+{
+    font-family: Alegreya Sans;
+    font-size: 17px;
+    font-weight: 400;
+    color: rgb(104, 104, 104);  
+     line-height: 30px;
+}
+/* End Of Baking */
+/*Start Of Contact Page  */
+.pcontact
+{
+   background-color: #F8F8F8;  
+  
+}
+.pcontact .container2
+{
+    display: flex;
+    justify-content: space-between;
+}
+.contact-information
+{
+    width: 50%;
+    margin: 80px 0;
+}
+.contact-map
+{
+    margin: 100px 50px 100px 30px;
+}
+.map-icons li 
+{
+    padding: 1px;
+    color: #686868;
+    font-family: Alegreya Sans;
+    font-size: 17px;
+    font-weight: 400;
+}
+.map-icons li i
+{
+    color: rgb(255, 255, 255);
+    width: 36px;
+    height: 36px;
+    line-height: 36px;
+    font-size: 18px;
+    top: 10px;
+    background:#8E7754;
+    border-radius: 50%;
+    margin: 10px 10px 10px 0;
+}
+.contact-information h2
+{
+    font-family: Alegreya ;
+    font-size: 30px;
+    font-weight: 400;
+    color: rgb(48, 48, 48);
+}
+.contact-information p
+{
+    font-family: Alegreya Sans;
+    font-size: 17px;
+    font-weight: 400;
+    color: rgb(104, 104, 104);
+    line-height: 30px; 
+    width: 90%;
+}
+.contact-information .par1
+{
+    margin: 30px 0 20px 0;
+}
+/*End Of Contact Page  */
+
+/* Start Of About Page */
+.about
+{
+      background-color: #403D38;
+}
+.about .container2 
+{
+    display: flex;
+}
+.about-items
+{
+    width: 25%;
+    margin: 10px 10px 60px 10px;
+}
+.about-items h3
+{
+    color: white;
+    font-family: Alegreya ;
+    font-size: 18px;
+    font-weight: 400;
+    padding: 35px 9 10px 0;
+}
+.about-items li
+{
+    font-family: Alegreya Sans;
+    font-size: 16px;
+    font-weight: 400; 
+    color: rgb(150, 150, 150);
+    padding: 10px 0 15px 0;
+    border-bottom: rgb(150, 150, 150, 0.2) solid 1px ;
+}
+.one li:nth-child(5) , .two li:nth-child(6) , .three li:nth-child(4)
+{
+    border-bottom:unset ;
+}
+.about-items li i
+{
+    margin: 5px 10px 5px 0;
+}
+.about-items p 
+{
+    font-family: Alegreya Sans;
+    font-size: 16px;
+    font-weight: 400; 
+    color: rgb(150, 150, 150); 
+    line-height: 30px;
+    width: 90%;
+}
+.all
+{
+    display: flex;
+}
+/* End Of About Page */
+/* Start Of Footer */
+.footer
+{
+    background-color: rgb(53, 51, 48);
+    text-align: center;
+    padding: 50px 0;
+}
+.footer p
+{
+        font-family: Alegreya Sans;
+    font-size: 16px;
+    font-weight: 400; 
+    color: rgb(150, 150, 150); 
+    padding: 10px;
+}
+.footer li
+{
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color:rgba(68, 64, 59) ;
+   margin: 2px;
+}
+.footer li i
+{
+    color: white;
+    padding-block: 10px;
+}
+.footer li:nth-child(1)
+{
+    transition: background-color 0.5s;
+}
+.footer li:nth-child(2)
+{
+    transition: background-color 0.5s;
+}
+.footer li:nth-child(3)
+{
+    transition: background-color 0.5s;
+}
+.footer li:nth-child(4)
+{
+    transition: background-color 0.5s;
+}
+.footer li:nth-child(1):hover 
+{
+    background-color: #3B5998;
+}
+.footer li:nth-child(2):hover
+{
+ background-color: #DD4B39;
+}
+.footer li:nth-child(3):hover 
+{
+    background-color: #007BB5;
+}
+.footer li:nth-child(4):hover
+{
+    background-color: #00ACED;
+}
+/* End Of Footer */
